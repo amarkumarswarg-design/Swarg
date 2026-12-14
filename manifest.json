@@ -1,10 +1,10 @@
 {
   "name": "SWARG Encryption",
   "short_name": "SWARG",
-  "description": "Military Grade AES-256 Encryption Tool",
+  "description": "Zero-Knowledge AES-256-GCM Text & File Encryption Tool",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0f",
+  "background_color": "#07090f",
   "theme_color": "#0ea5e9",
   "orientation": "portrait-primary",
   "icons": [
@@ -26,15 +26,22 @@
     {
       "name": "Encrypt Text",
       "short_name": "Encrypt",
-      "description": "Encrypt text with AES-256",
+      "description": "Encrypt text with AES-256-GCM",
       "url": "/#encrypt",
       "icons": [{ "src": "icon.png", "sizes": "192x192" }]
     },
     {
       "name": "Decrypt Text",
       "short_name": "Decrypt",
-      "description": "Decrypt AES-256 encrypted text",
+      "description": "Decrypt AES-256-GCM text",
       "url": "/#decrypt",
+      "icons": [{ "src": "icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "File Vault",
+      "short_name": "Files",
+      "description": "Encrypt or decrypt photos & PDFs locally",
+      "url": "/#files",
       "icons": [{ "src": "icon.png", "sizes": "192x192" }]
     }
   ]

@@ -1,1384 +1,966 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <script>
-  const path = window.location.pathname.toLowerCase();
-  if (path === '/ig' || path === '/instagram') {
-    window.location.href = "https://www.instagram.com/president.amar";
-  } else if (path === '/fb' || path === '/facebook') {
-    window.location.href = "https://www.facebook.com/Official.amar.kumarr";
-  } else if (path === '/tt' || path === '/tiktok') {
-    window.location.href = "https://www.tiktok.com/@Iamamarcanada";
-  } else if (path === '/yt' || path === '/youtube') {
-    window.location.href = "https://youtube.com/@amarkumarswarg?si=qtv4EBiZgs9vzdzu";
-  } else if (path === '/tg' || path === '/telegram') {
-    window.location.href = "https://t.me/TheAmarHQ";
-  } else if (path === '/x' || path === '/twitter') {
-    window.location.href = "https://x.com/AmarKumarX";
-  } else if (path === '/email' || path === '/mail') {
-    window.location.href = "mailto:amar@hiamar.online";
-  } else if (path === '/upi' || path === '/donate' || path === '/support') {
-    window.location.href = "upi://pay?pa=amarkumarr@fam&pn=Amar%20Kumar&cu=INR";
-  }
-      </script>
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SWARG - Military Grade AES-256 Encryption</title>
-    <meta name="description" content="Professional AES-256 Encryption Tool with Real Security">
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="icon.png" type="image/png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #0ea5e9;
-            --primary-dark: #0284c7;
-            --accent: #10b981;
-            --danger: #ef4444;
-            --warning: #f59e0b;
-            --dark-900: #0a0a0f;
-            --dark-800: #121218;
-            --dark-700: #1a1a24;
-            --dark-600: #242432;
-            --light: #f8fafc;
-            --gray: #94a3b8;
-            --success: #22c55e;
-        }
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-        }
-        
-        body {
-            background-color: var(--dark-900);
-            color: var(--light);
-            min-height: 100vh;
-            overflow-x: hidden;
-            position: relative;
-        }
-        
-        /* Subtle animated background */
-        .bg-animation {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            opacity: 0.1;
-            pointer-events: none;
-        }
-        
-        .bg-grid {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                linear-gradient(rgba(14, 165, 233, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(14, 165, 233, 0.05) 1px, transparent 1px);
-            background-size: 50px 50px;
-            animation: gridMove 20s linear infinite;
-        }
-        
-        @keyframes gridMove {
-            0% { transform: translate(0, 0); }
-            100% { transform: translate(50px, 50px); }
-        }
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      const path = window.location.pathname.toLowerCase().replace(/\/+$/, '') || '/';
+      const routes = {
+        '/ig': 'https://www.instagram.com/president.amar',
+        '/instagram': 'https://www.instagram.com/president.amar',
+        '/tt': 'https://www.tiktok.com/@Iamamarcanada',
+        '/tiktok': 'https://www.tiktok.com/@Iamamarcanada',
+        '/tg': 'https://t.me/TheAmarHQ',
+        '/telegram': 'https://t.me/TheAmarHQ',
+        '/x': 'https://x.com/AmarKumarX',
+        '/twitter': 'https://x.com/AmarKumarX',
+        '/email': 'mailto:amar@hiamar.online',
+        '/mail': 'mailto:amar@hiamar.online',
+        '/upi': 'upi://pay?pa=amarkumarr@fam&pn=Amar%20Kumar&cu=INR',
+        '/donate': 'upi://pay?pa=amarkumarr@fam&pn=Amar%20Kumar&cu=INR',
+        '/support': 'upi://pay?pa=amarkumarr@fam&pn=Amar%20Kumar&cu=INR'
+      };
+      if (routes[path]) {
+        window.location.replace(routes[path]);
+      }
+    })();
+  </script>
 
-        /* Floating Dots Canvas */
-        .dots-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: 0;
-            pointer-events: none;
-        }
-        
-        /* Header */
-        .header {
-            padding: 2rem 1.5rem;
-            text-align: center;
-            background: linear-gradient(to bottom, var(--dark-900), transparent);
-            position: relative;
-            z-index: 1;
-        }
-        
-        .header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 1px;
-            background: linear-gradient(to right, transparent, var(--primary), transparent);
-        }
-        
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.5rem;
-        }
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SWARG — AES-256 Zero-Knowledge Encryption</title>
+  <meta name="description" content="Zero-knowledge AES-256-GCM encryption tool for text, shareable secret links, and local file vault. Runs 100% offline in your browser.">
+  <meta name="theme-color" content="#07090f">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07090f;
+      --surface: rgba(15, 20, 32, 0.78);
+      --surface-solid: #101624;
+      --surface-2: #172033;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-focus: rgba(14, 165, 233, 0.6);
+      --primary: #0ea5e9;
+      --primary-2: #38bdf8;
+      --accent: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --radius: 16px;
+    }
 
-        /* ✅ FIX 1: SWARG shine reduced - naam clearly visible */
-        .logo {
-            font-size: 5rem;
-            font-weight: 800;
-            letter-spacing: 8px;
-            position: relative;
-            display: inline-block;
-            color: #fff8dc;
-            /* Glow kam kiya - sirf halka glow */
-            animation: swargGlow 2.5s ease-in-out infinite alternate;
-        }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        .logo::before {
-            content: 'SWARG';
-            position: absolute;
-            top: 0; left: 0;
-            background: linear-gradient(135deg, #fff5a0 0%, #ffd700 25%, #fffacd 50%, #ff9900 75%, #ffd700 100%);
-            background-size: 200% auto;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: goldShine 2s linear infinite;
-        }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
 
-        @keyframes goldShine {
-            0% { background-position: 0% center; }
-            100% { background-position: 200% center; }
-        }
+    /* Ambient Cyber-Glass Backdrop */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 12%, rgba(14, 165, 233, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 18%, rgba(16, 185, 129, 0.10), transparent 38%),
+        radial-gradient(circle at 50% 90%, rgba(56, 189, 248, 0.08), transparent 45%);
+      pointer-events: none;
+    }
 
-        /* ✅ Glow halka kiya - naam clearly dikhega */
-        @keyframes swargGlow {
-            0% {
-                text-shadow: 0 0 6px rgba(255, 215, 0, 0.5), 0 0 12px rgba(255, 170, 0, 0.3);
-            }
-            50% {
-                text-shadow: 0 0 10px rgba(255, 224, 102, 0.6), 0 0 20px rgba(255, 215, 0, 0.4), 0 0 35px rgba(255, 170, 0, 0.2);
-            }
-            100% {
-                text-shadow: 0 0 8px rgba(255, 215, 0, 0.5), 0 0 16px rgba(255, 136, 0, 0.3);
-            }
-        }
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: radial-gradient(ellipse at center, black 40%, transparent 90%);
+      pointer-events: none;
+    }
 
-        .logo::after {
-            content: '';
-            position: absolute;
-            bottom: -8px;
-            left: 10%;
-            width: 80%;
-            height: 3px;
-            background: linear-gradient(to right, transparent, #ffd700, #ff9900, #ffd700, transparent);
-            border-radius: 50%;
-            animation: swargGlow 2.5s ease-in-out infinite alternate;
-        }
+    /* Top Minimal Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(7, 9, 15, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
 
-        /* AMAR KUMAR Gold Shine */
-        .developer {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            font-size: 1.25rem;
-            color: var(--gray);
-        }
-        
-        .developer-name {
-            font-weight: 700;
-            font-size: 1.3rem;
-            letter-spacing: 3px;
-            background: linear-gradient(90deg,
-                #b8860b 0%,
-                #ffd700 20%,
-                #fffacd 40%,
-                #ffd700 60%,
-                #ff9900 80%,
-                #ffd700 100%);
-            background-size: 200% auto;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: goldShine 1.8s linear infinite;
-            filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.6));
-        }
-        
-        .verified {
-            color: #ffd700;
-            font-size: 1rem;
-            filter: drop-shadow(0 0 4px rgba(255, 215, 0, 0.8));
-            animation: verifiedPulse 2s ease-in-out infinite;
-        }
+    .navbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
 
-        @keyframes verifiedPulse {
-            0%, 100% { filter: drop-shadow(0 0 4px rgba(255, 215, 0, 0.8)); }
-            50% { filter: drop-shadow(0 0 12px rgba(255, 215, 0, 1)); }
-        }
-        
-        /* Tabs */
-        .tabs-container {
-            max-width: 900px;
-            margin: 0 auto 2rem;
-            padding: 0 1.5rem;
-            position: relative;
-            z-index: 1;
-        }
-        
-        /* UPDATED: Tabs always side by side - never stack */
-        .tabs {
-            display: flex;
-            flex-direction: row;
-            background: var(--dark-700);
-            border-radius: 12px;
-            padding: 6px;
-            border: 1px solid var(--dark-600);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-        }
-        
-        .tab {
-            flex: 1;
-            padding: 18px 24px;
-            text-align: center;
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--gray);
-            background: transparent;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-        }
-        
-        .tab:hover {
-            color: var(--light);
-            background: rgba(14, 165, 233, 0.1);
-        }
-        
-        .tab.active {
-            background: var(--primary);
-            color: var(--light);
-            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
-        }
-        
-        /* Main Content */
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 0 1.5rem 3rem;
-            position: relative;
-            z-index: 1;
-        }
-        
-        .tab-content {
-            display: none;
-            animation: fadeIn 0.4s ease-out;
-        }
-        
-        .tab-content.active {
-            display: block;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .card {
-            background: var(--dark-800);
-            border-radius: 16px;
-            padding: 2rem;
-            border: 1px solid var(--dark-600);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-            margin-bottom: 2rem;
-        }
-        
-        .card-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 1.5rem;
-        }
-        
-        .card-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.5rem;
-            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
-        }
-        
-        .card-title {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--light);
-        }
-        
-        /* Form Elements */
-        .input-group {
-            margin-bottom: 1.5rem;
-        }
-        
-        .label {
-            display: block;
-            margin-bottom: 0.75rem;
-            color: var(--gray);
-            font-size: 0.95rem;
-            font-weight: 500;
-        }
-        
-        .input-wrapper {
-            position: relative;
-        }
-        
-        .textarea, .input {
-            width: 100%;
-            padding: 18px;
-            background: var(--dark-700);
-            border: 2px solid var(--dark-600);
-            border-radius: 12px;
-            color: var(--light);
-            font-size: 1rem;
-            font-family: 'JetBrains Mono', monospace;
-            resize: vertical;
-            transition: all 0.3s ease;
-        }
-        
-        .textarea:focus, .input:focus {
-            outline: none;
-            border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
-            background: var(--dark-800);
-        }
-        
-        .textarea {
-            min-height: 180px;
-            line-height: 1.6;
-        }
-        
-        .password-input {
-            padding-right: 50px;
-        }
-        
-        .toggle-password {
-            position: absolute;
-            right: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: none;
-            border: none;
-            color: var(--gray);
-            cursor: pointer;
-            font-size: 1.1rem;
-            transition: color 0.2s;
-        }
-        
-        .toggle-password:hover {
-            color: var(--light);
-        }
-        
-        .key-info {
-            margin-top: 0.5rem;
-            font-size: 0.875rem;
-            color: var(--gray);
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        
-        .key-info i {
-            color: var(--warning);
-        }
-        
-        /* Buttons */
-        .button-group {
-            display: flex;
-            gap: 1rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
-        }
-        
-        .button {
-            padding: 16px 32px;
-            border: none;
-            border-radius: 12px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            flex: 1;
-            min-width: 200px;
-        }
-        
-        .button-primary {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white;
-            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
-        }
-        
-        .button-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(14, 165, 233, 0.4);
-        }
-        
-        .button-primary:active {
-            transform: translateY(0);
-        }
-        
-        .button-secondary {
-            background: var(--dark-700);
-            color: var(--light);
-            border: 2px solid var(--dark-600);
-        }
-        
-        .button-secondary:hover {
-            background: var(--dark-600);
-            border-color: var(--gray);
-        }
-        
-        /* Result Container */
-        .result-container {
-            margin-top: 2rem;
-            padding: 1.5rem;
-            background: var(--dark-700);
-            border-radius: 12px;
-            border: 1px solid var(--dark-600);
-            display: none;
-            animation: slideUp 0.4s ease-out;
-        }
-        
-        @keyframes slideUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .result-container.show {
-            display: block;
-        }
-        
-        .result-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1.25rem;
-        }
-        
-        .result-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--light);
-        }
-        
-        .copy-button {
-            padding: 8px 16px;
-            background: var(--dark-600);
-            color: var(--light);
-            border: 1px solid var(--dark-600);
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            transition: all 0.2s;
-        }
-        
-        .copy-button:hover {
-            background: var(--dark-500);
-            border-color: var(--primary);
-        }
-        
-        .result-content {
-            padding: 1rem;
-            background: var(--dark-900);
-            border-radius: 8px;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.95rem;
-            line-height: 1.6;
-            color: var(--light);
-            margin-bottom: 1.25rem;
-            word-break: break-all;
-            max-height: 300px;
-            overflow-y: auto;
-        }
-        
-        .expiry-info {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--warning);
-            font-size: 0.9rem;
-            padding: 12px;
-            background: rgba(245, 158, 11, 0.1);
-            border-radius: 8px;
-            border-left: 4px solid var(--warning);
-        }
-        
-        /* About Section */
-        .about-section {
-            margin-top: 3rem;
-            padding: 2.5rem;
-            background: var(--dark-800);
-            border-radius: 16px;
-            border: 1px solid var(--dark-600);
-        }
-        
-        .about-title {
-            font-size: 1.8rem;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            color: var(--light);
-            text-align: center;
-        }
-        
-        .about-content {
-            line-height: 1.7;
-            color: var(--gray);
-            margin-bottom: 2rem;
-        }
-        
-        .tech-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-        
-        .tech-card {
-            background: var(--dark-700);
-            padding: 1.5rem;
-            border-radius: 12px;
-            border: 1px solid var(--dark-600);
-        }
-        
-        .tech-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--light);
-            margin-bottom: 0.75rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .tech-desc {
-            font-size: 0.95rem;
-            color: var(--gray);
-            line-height: 1.6;
-        }
-        
-        /* Footer */
-        .footer {
-            text-align: center;
-            padding: 2rem 1.5rem;
-            color: var(--gray);
-            font-size: 0.9rem;
-            border-top: 1px solid var(--dark-700);
-            margin-top: 3rem;
-            position: relative;
-            z-index: 1;
-        }
-        
-        /* Toast Notification */
-        .toast {
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            padding: 1rem 1.5rem;
-            background: var(--dark-800);
-            color: var(--light);
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-            border-left: 4px solid var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transform: translateX(400px);
-            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            z-index: 1000;
-            max-width: 380px;
-            border: 1px solid var(--dark-600);
-        }
-        
-        .toast.show {
-            transform: translateX(0);
-        }
-        
-        .toast.success {
-            border-left-color: var(--success);
-        }
-        
-        .toast.error {
-            border-left-color: var(--danger);
-        }
-        
-        /* ✅ FIX 3: Scan/Loading Animation */
-        .loading-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(10, 10, 15, 0.92);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 2000;
-            backdrop-filter: blur(10px);
-        }
-        
-        .loading-overlay.show {
-            display: flex;
-            animation: fadeIn 0.3s ease-out;
-        }
-        
-        .loading-content {
-            text-align: center;
-            max-width: 400px;
-            padding: 2rem;
-        }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
 
-        /* Scan bar + scan line effect */
-        .scan-box {
-            position: relative;
-            width: 260px;
-            height: 80px;
-            margin: 1.5rem auto;
-            border: 2px solid rgba(14, 165, 233, 0.4);
-            border-radius: 10px;
-            overflow: hidden;
-            background: rgba(14, 165, 233, 0.04);
-        }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
 
-        .scan-line {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            background: linear-gradient(90deg,
-                transparent 0%,
-                var(--primary) 30%,
-                #ffffff 50%,
-                var(--primary) 70%,
-                transparent 100%);
-            box-shadow: 0 0 12px var(--primary), 0 0 24px rgba(14,165,233,0.5);
-            animation: scanMove 1.2s ease-in-out infinite;
-        }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
 
-        @keyframes scanMove {
-            0%   { top: 0; opacity: 1; }
-            45%  { top: calc(100% - 3px); opacity: 1; }
-            50%  { top: calc(100% - 3px); opacity: 0.3; }
-            55%  { top: 0; opacity: 0.3; }
-            60%  { opacity: 1; }
-            100% { top: 0; opacity: 1; }
-        }
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 1.5px;
+      background: linear-gradient(90deg, #f8fafc, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
 
-        .scan-text-inside {
-            position: absolute;
-            width: 100%;
-            top: 50%;
-            transform: translateY(-50%);
-            text-align: center;
-            font-size: 0.8rem;
-            letter-spacing: 3px;
-            color: rgba(14, 165, 233, 0.7);
-            font-family: 'JetBrains Mono', monospace;
-            animation: blinkText 1.2s ease-in-out infinite;
-        }
+    .brand-sub {
+      font-size: 0.7rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
 
-        @keyframes blinkText {
-            0%, 100% { opacity: 0.5; }
-            50% { opacity: 1; }
-        }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-        .scanning-animation {
-            width: 200px;
-            height: 4px;
-            background: linear-gradient(90deg, 
-                transparent 0%, 
-                var(--primary) 20%, 
-                var(--accent) 50%, 
-                var(--primary) 80%, 
-                transparent 100%);
-            margin: 1rem auto 0;
-            border-radius: 4px;
-            animation: scanning 1.5s ease-in-out infinite;
-        }
-        
-        @keyframes scanning {
-            0% { transform: translateX(-100px) scaleX(0.1); opacity: 0; }
-            50% { transform: translateX(0) scaleX(1); opacity: 1; }
-            100% { transform: translateX(100px) scaleX(0.1); opacity: 0; }
-        }
-        
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .logo {
-                font-size: 3.5rem;
-            }
-            
-            .button {
-                min-width: 100%;
-            }
-            
-            /* Tabs hamesha side by side */
-            .tabs {
-                flex-direction: row;
-            }
+    .icon-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
 
-            .tab {
-                padding: 14px 10px;
-                font-size: 0.95rem;
-            }
-            
-            .card {
-                padding: 1.5rem;
-            }
-            
-            .about-section {
-                padding: 1.5rem;
-            }
-            
-            .tech-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        
-        @media (max-width: 480px) {
-            .logo {
-                font-size: 2.8rem;
-                letter-spacing: 4px;
-            }
-            
-            .developer {
-                font-size: 1rem;
-            }
-            
-            .container, .tabs-container {
-                padding: 0 1rem;
-            }
+    .icon-btn:hover {
+      border-color: var(--primary);
+      background: rgba(14, 165, 233, 0.14);
+    }
 
-            .tab {
-                padding: 12px 8px;
-                font-size: 0.85rem;
-                gap: 6px;
-            }
-        }
-    </style>
+    .icon-btn.muted {
+      color: var(--muted);
+    }
+
+    .icon-btn.install-pill {
+      background: rgba(14, 165, 233, 0.16);
+      border-color: rgba(14, 165, 233, 0.45);
+      color: var(--primary-2);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Hero Compact Strip */
+    .hero {
+      max-width: 880px;
+      margin: 22px auto 16px;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .hero p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .zero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      color: #34d399;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 18px 48px;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      padding: 6px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+
+    .tab {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 12px 10px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .tab:hover { color: var(--text); background: rgba(255, 255, 255, 0.04); }
+
+    .tab.active {
+      background: linear-gradient(135deg, #0ea5e9, #0284c7);
+      color: #fff;
+      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.28);
+    }
+
+    .tab-content { display: none; animation: fadeIn 0.25s ease; }
+    .tab-content.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Glass Card */
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+      margin-bottom: 20px;
+    }
+
+    .field-group { margin-bottom: 16px; }
+
+    .field-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+
+    .field-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .mini-link-btn {
+      background: none;
+      border: none;
+      color: var(--primary-2);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .mini-link-btn:hover { text-decoration: underline; }
+
+    .textarea, .input, .select {
+      width: 100%;
+      background: rgba(7, 9, 15, 0.72);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      font-size: 0.94rem;
+      padding: 13px 14px;
+      transition: all 0.2s ease;
+      outline: none;
+    }
+
+    .textarea, .mono-input { font-family: 'JetBrains Mono', monospace; }
+
+    .textarea {
+      min-height: 150px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .textarea:focus, .input:focus, .select:focus {
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.14);
+    }
+
+    .input-wrap { position: relative; }
+    .password-input { padding-right: 46px; }
+
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 4px;
+    }
+
+    .toggle-password:hover { color: var(--text); }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 14px;
+    }
+
+    /* Strength Bar */
+    .strength-track {
+      height: 5px;
+      background: rgba(148, 163, 184, 0.14);
+      border-radius: 999px;
+      margin-top: 8px;
+      overflow: hidden;
+    }
+
+    .strength-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.25s ease, background 0.25s ease;
+    }
+
+    .strength-text {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      flex: 1;
+      min-width: 150px;
+      padding: 13px 18px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #0284c7);
+      color: #fff;
+      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.25);
+    }
+
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 26px rgba(14, 165, 233, 0.35); }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.07); }
+
+    /* Output Box */
+    .result-box {
+      margin-top: 18px;
+      padding: 16px;
+      background: rgba(7, 9, 15, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: none;
+    }
+
+    .result-box.show { display: block; animation: fadeIn 0.25s ease; }
+
+    .result-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .result-head h3 { font-size: 0.88rem; letter-spacing: 0.4px; color: var(--muted); }
+
+    .result-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .chip-btn {
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .chip-btn:hover { border-color: var(--primary); }
+
+    .result-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      background: #05070c;
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      padding: 12px;
+      border-radius: 10px;
+      max-height: 220px;
+      overflow-y: auto;
+      word-break: break-all;
+      color: #e2e8f0;
+    }
+
+    .status-banner {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-banner.warn {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      color: #fbbf24;
+    }
+
+    .status-banner.ok {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      color: #34d399;
+    }
+
+    /* File Vault Dropzone */
+    .dropzone {
+      border: 2px dashed rgba(14, 165, 233, 0.35);
+      border-radius: 14px;
+      padding: 28px 16px;
+      text-align: center;
+      cursor: pointer;
+      background: rgba(14, 165, 233, 0.03);
+      transition: all 0.2s ease;
+    }
+
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--primary);
+      background: rgba(14, 165, 233, 0.08);
+    }
+
+    .dropzone i { font-size: 2rem; color: var(--primary-2); margin-bottom: 8px; }
+    .dropzone p { font-size: 0.9rem; color: var(--text); font-weight: 600; }
+    .dropzone span { font-size: 0.78rem; color: var(--muted); }
+
+    /* About + Creator Section */
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px;
+    }
+
+    .feature-card h4 {
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+
+    .feature-card i { color: var(--primary-2); }
+    .feature-card p { font-size: 0.82rem; color: var(--muted); }
+
+    .creator-card {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.08), rgba(16, 185, 129, 0.06));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .creator-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .creator-id {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .creator-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0ea5e9, #10b981);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    .creator-name {
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .creator-name i { color: #38bdf8; font-size: 0.9rem; }
+    .creator-role { font-size: 0.8rem; color: var(--muted); }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .social-pill {
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(7, 9, 15, 0.65);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+
+    .social-pill:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding-top: 12px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 340px;
+      font-size: 0.88rem;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .toast.success { border-left-color: var(--accent); }
+    .toast.error { border-left-color: var(--danger); }
+    .toast.warning { border-left-color: var(--warning); }
+
+    /* Loading Overlay */
+    .loading-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(7, 9, 15, 0.86);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .loading-overlay.show { display: flex; }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 3px solid rgba(14, 165, 233, 0.2);
+      border-top-color: var(--primary);
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (max-width: 640px) {
+      .two-col { grid-template-columns: 1fr; }
+      .tab { font-size: 0.82rem; padding: 10px 6px; gap: 5px; }
+      .card { padding: 16px; }
+      .hero h1 { font-size: 1.25rem; }
+      .toast { left: 16px; right: 16px; max-width: none; }
+    }
+  </style>
 </head>
 <body>
-    <!-- Background Animation -->
-    <div class="bg-animation">
-        <div class="bg-grid"></div>
+  <div class="ambient-bg"></div>
+  <div class="grid-bg"></div>
+
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <p style="font-size:0.9rem;color:var(--muted);font-family:'JetBrains Mono',monospace;">AES-256-GCM Processing...</p>
+  </div>
+
+  <!-- Minimal Sticky Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/" class="brand">
+        <img src="icon.png" alt="SWARG">
+        <div class="brand-text">
+          <span class="brand-title">SWARG</span>
+          <span class="brand-sub">AES-256-GCM</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn install-pill hidden" id="installAppBtn">
+          <i class="fas fa-download"></i> <span>Install</span>
+        </button>
+        <button type="button" class="icon-btn" id="soundToggleBtn" title="Toggle Sound">
+          <i class="fas fa-volume-up" id="soundToggleIcon"></i>
+        </button>
+        <button type="button" class="icon-btn" onclick="document.getElementById('aboutSection').scrollIntoView({behavior:'smooth'})">
+          <i class="fas fa-info-circle"></i> <span>About</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Compact Header Strip -->
+  <section class="hero">
+    <div>
+      <h1>Zero-Knowledge Encryption</h1>
+      <p>Lock text, secret links, or files locally in your browser.</p>
+    </div>
+    <div class="zero-badge">
+      <i class="fas fa-shield-alt"></i> 100% Client-Side · Offline Ready
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="container">
+    <div class="tabs">
+      <button type="button" class="tab active" data-tab="encrypt">
+        <i class="fas fa-lock"></i> Encrypt
+      </button>
+      <button type="button" class="tab" data-tab="decrypt">
+        <i class="fas fa-unlock"></i> Decrypt
+      </button>
+      <button type="button" class="tab" data-tab="files">
+        <i class="fas fa-file-shield"></i> <i class="fas fa-folder-open"></i> File Vault
+      </button>
     </div>
 
-    <!-- Floating Dots Canvas -->
-    <canvas class="dots-canvas" id="dotsCanvas"></canvas>
-    
-    <!-- ✅ FIX 3: Loading Overlay with proper scan animation -->
-    <div class="loading-overlay" id="loadingOverlay">
-        <div class="loading-content">
-            <div class="card-icon" style="margin: 0 auto 1.5rem;">
-                <i class="fas fa-shield-alt"></i>
-            </div>
-            <h2 style="color: var(--light); margin-bottom: 0.5rem;">Military Grade Encryption</h2>
-            <p style="color: var(--gray); margin-bottom: 0.5rem;">Processing with AES-256-GCM</p>
-            <div class="scan-box">
-                <div class="scan-line"></div>
-                <div class="scan-text-inside">SCANNING...</div>
-            </div>
-            <div class="scanning-animation"></div>
-            <p style="color: var(--gray); font-size: 0.9rem; margin-top: 1.5rem;">
-                <i class="fas fa-lock"></i> All operations are performed locally
-            </p>
+    <!-- ENCRYPT TAB -->
+    <section class="tab-content active" id="encrypt-tab">
+      <div class="card">
+        <div class="field-group">
+          <div class="field-label-row">
+            <label class="field-label" for="encryptText">Secret Message</label>
+            <span class="field-label" id="encryptCharCount">0 chars</span>
+          </div>
+          <textarea class="textarea" id="encryptText" placeholder="Write or paste sensitive text to lock with AES-256-GCM..."></textarea>
         </div>
-    </div>
-    
-    <!-- Header -->
-    <header class="header">
-        <div class="logo-container">
-            <h1 class="logo">SWARG</h1>
-            <div class="developer">
-                <span class="developer-name">AMAR KUMAR</span>
-                <i class="fas fa-check-circle verified"></i>
+
+        <div class="two-col">
+          <div class="field-group">
+            <div class="field-label-row">
+              <label class="field-label" for="encryptPassword">Encryption Password</label>
+              <button type="button" class="mini-link-btn" id="genPassBtn"><i class="fas fa-magic"></i> Generate Strong</button>
             </div>
+            <div class="input-wrap">
+              <input type="password" class="input password-input" id="encryptPassword" placeholder="Min 8 characters">
+              <button type="button" class="toggle-password" data-target="encryptPassword" aria-label="Toggle password">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+            <div class="strength-track"><div class="strength-fill" id="passStrengthBar"></div></div>
+            <div class="strength-text"><span id="passStrengthLabel">Enter a strong password</span></div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-label-row">
+              <label class="field-label" for="expirySelect">Auto-Expiry Timer</label>
+            </div>
+            <select class="select" id="expirySelect">
+              <option value="300000">5 Minutes</option>
+              <option value="1800000" selected>30 Minutes</option>
+              <option value="86400000">24 Hours</option>
+              <option value="0">Never Expire</option>
+            </select>
+          </div>
         </div>
-    </header>
-    
-    <!-- Tabs -->
-    <div class="tabs-container">
-        <div class="tabs">
-            <button class="tab active" data-tab="encrypt">
-                <i class="fas fa-lock"></i> ENCRYPT
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="encryptBtn">
+            <i class="fas fa-shield-alt"></i> Encrypt Text
+          </button>
+          <button type="button" class="btn btn-secondary" id="clearEncryptBtn">
+            <i class="fas fa-eraser"></i> Clear
+          </button>
+        </div>
+
+        <div class="result-box" id="encryptResult">
+          <div class="result-head">
+            <h3>ENCRYPTED CIPHERTEXT</h3>
+            <div class="result-actions">
+              <button type="button" class="chip-btn" id="copyEncryptBtn"><i class="fas fa-copy"></i> Copy Text</button>
+              <button type="button" class="chip-btn" id="shareLinkBtn"><i class="fas fa-link"></i> Copy Secret Link</button>
+            </div>
+          </div>
+          <div class="result-code" id="encryptedOutput"></div>
+          <div class="status-banner warn" id="expiryBanner">
+            <i class="fas fa-clock"></i>
+            <span id="expiryBannerText">Expires in <strong id="expiryTimer">30:00</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECRYPT TAB -->
+    <section class="tab-content" id="decrypt-tab">
+      <div class="card">
+        <div class="field-group">
+          <div class="field-label-row">
+            <label class="field-label" for="decryptText">Encrypted Text</label>
+          </div>
+          <textarea class="textarea" id="decryptText" placeholder="Paste encrypted SWARG text here (or open a secret ?d= link)..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label-row">
+            <label class="field-label" for="decryptPassword">Decryption Password</label>
+          </div>
+          <div class="input-wrap">
+            <input type="password" class="input password-input" id="decryptPassword" placeholder="Enter the exact encryption password">
+            <button type="button" class="toggle-password" data-target="decryptPassword" aria-label="Toggle password">
+              <i class="fas fa-eye"></i>
             </button>
-            <button class="tab" data-tab="decrypt">
-                <i class="fas fa-unlock"></i> DECRYPT
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="decryptBtn">
+            <i class="fas fa-unlock-alt"></i> Decrypt Text
+          </button>
+          <button type="button" class="btn btn-secondary" id="clearDecryptBtn">
+            <i class="fas fa-eraser"></i> Clear
+          </button>
+        </div>
+
+        <div class="result-box" id="decryptResult">
+          <div class="result-head">
+            <h3>DECRYPTED MESSAGE</h3>
+            <div class="result-actions">
+              <button type="button" class="chip-btn" id="copyDecryptBtn"><i class="fas fa-copy"></i> Copy</button>
+            </div>
+          </div>
+          <div class="result-code" id="decryptedOutput" style="white-space:pre-wrap;word-break:break-word;"></div>
+          <div class="status-banner ok">
+            <i class="fas fa-check-circle"></i>
+            <span>Decryption verified — data integrity intact.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILE VAULT TAB -->
+    <section class="tab-content" id="files-tab">
+      <div class="card">
+        <div class="dropzone" id="fileDropzone">
+          <input type="file" id="vaultFileInput" hidden>
+          <i class="fas fa-cloud-upload-alt"></i>
+          <p id="vaultFileName">Tap or drop any Photo, PDF, or .swarg file</p>
+          <span id="vaultFileMeta">Encrypted locally with AES-256-GCM · Nothing is uploaded</span>
+        </div>
+
+        <div class="field-group" style="margin-top:16px;">
+          <div class="field-label-row">
+            <label class="field-label" for="filePassword">Vault Password</label>
+          </div>
+          <div class="input-wrap">
+            <input type="password" class="input password-input" id="filePassword" placeholder="Password to lock or unlock file (min 8 chars)">
+            <button type="button" class="toggle-password" data-target="filePassword" aria-label="Toggle password">
+              <i class="fas fa-eye"></i>
             </button>
+          </div>
         </div>
-    </div>
-    
-    <!-- Main Content -->
-    <div class="container">
-        <!-- Encrypt Tab -->
-        <div class="tab-content active" id="encrypt-tab">
-            <div class="card">
-                <div class="card-header">
-                    <div class="card-icon">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                    <h2 class="card-title">AES-256 Encryption</h2>
-                </div>
-                
-                <div class="input-group">
-                    <label class="label">Text to Encrypt</label>
-                    <textarea 
-                        class="textarea" 
-                        id="encryptText" 
-                        placeholder="Enter sensitive text to encrypt..."
-                        rows="5"></textarea>
-                </div>
-                
-                <div class="input-group">
-                    <label class="label">Encryption Password</label>
-                    <div class="input-wrapper">
-                        <input 
-                            type="password" 
-                            class="input password-input" 
-                            id="encryptPassword" 
-                            placeholder="Enter strong password (required)">
-                        <button class="toggle-password" type="button" data-target="encryptPassword">
-                            <i class="fas fa-eye"></i>
-                        </button>
-                    </div>
-                    <div class="key-info">
-                        <i class="fas fa-info-circle"></i>
-                        Password is required for AES-256 encryption. Store it securely.
-                    </div>
-                </div>
-                
-                <div class="button-group">
-                    <button class="button button-primary" id="encryptBtn">
-                        <i class="fas fa-shield-alt"></i> ENCRYPT NOW
-                    </button>
-                    <button class="button button-secondary" id="clearEncryptBtn">
-                        <i class="fas fa-eraser"></i> CLEAR ALL
-                    </button>
-                </div>
-                
-                <!-- Result will appear here -->
-                <div class="result-container" id="encryptResult">
-                    <div class="result-header">
-                        <h3 class="result-title">ENCRYPTED OUTPUT</h3>
-                        <button class="copy-button" id="copyEncryptBtn">
-                            <i class="fas fa-copy"></i> COPY
-                        </button>
-                    </div>
-                    <div class="result-content" id="encryptedOutput"></div>
-                    <div class="expiry-info">
-                        <i class="fas fa-clock"></i>
-                        <span>This encrypted data will expire in <span id="expiryTimer">30:00</span> minutes</span>
-                    </div>
-                </div>
-            </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="encryptFileBtn">
+            <i class="fas fa-lock"></i> Lock &amp; Download (.swarg)
+          </button>
+          <button type="button" class="btn btn-secondary" id="decryptFileBtn">
+            <i class="fas fa-unlock"></i> Unlock .swarg File
+          </button>
         </div>
-        
-        <!-- Decrypt Tab -->
-        <div class="tab-content" id="decrypt-tab">
-            <div class="card">
-                <div class="card-header">
-                    <div class="card-icon">
-                        <i class="fas fa-unlock"></i>
-                    </div>
-                    <h2 class="card-title">AES-256 Decryption</h2>
-                </div>
-                
-                <div class="input-group">
-                    <label class="label">Encrypted Text</label>
-                    <textarea 
-                        class="textarea" 
-                        id="decryptText" 
-                        placeholder="Paste encrypted text here..."
-                        rows="5"></textarea>
-                </div>
-                
-                <div class="input-group">
-                    <label class="label">Decryption Password</label>
-                    <div class="input-wrapper">
-                        <input 
-                            type="password" 
-                            class="input password-input" 
-                            id="decryptPassword" 
-                            placeholder="Enter the same password used for encryption">
-                        <button class="toggle-password" type="button" data-target="decryptPassword">
-                            <i class="fas fa-eye"></i>
-                        </button>
-                    </div>
-                    <div class="key-info">
-                        <i class="fas fa-key"></i>
-                        Must match the password used during encryption
-                    </div>
-                </div>
-                
-                <div class="button-group">
-                    <button class="button button-primary" id="decryptBtn">
-                        <i class="fas fa-unlock-alt"></i> DECRYPT NOW
-                    </button>
-                    <button class="button button-secondary" id="clearDecryptBtn">
-                        <i class="fas fa-eraser"></i> CLEAR ALL
-                    </button>
-                </div>
-                
-                <!-- Result will appear here -->
-                <div class="result-container" id="decryptResult">
-                    <div class="result-header">
-                        <h3 class="result-title">DECRYPTED TEXT</h3>
-                        <button class="copy-button" id="copyDecryptBtn">
-                            <i class="fas fa-copy"></i> COPY
-                        </button>
-                    </div>
-                    <div class="result-content" id="decryptedOutput"></div>
-                    <div class="expiry-info">
-                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
-                        <span>Decryption successful. Data integrity verified.</span>
-                    </div>
-                </div>
-            </div>
+      </div>
+    </section>
+
+    <!-- About & Creator Section -->
+    <section id="aboutSection" style="margin-top: 28px;">
+      <h2 class="section-title"><i class="fas fa-shield-alt" style="color:var(--primary-2);"></i> About SWARG Encryption</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h4><i class="fas fa-lock"></i> AES-256-GCM</h4>
+          <p>PBKDF2 (100,000 SHA-256 rounds) + random 16-byte salt &amp; 12-byte IV on every lock.</p>
         </div>
-        
-        <!-- About Section -->
-        <div class="about-section">
-            <h2 class="about-title">About SWARG Encryption</h2>
-            <div class="about-content">
-                <p>SWARG implements genuine AES-256-GCM (Advanced Encryption Standard with 256-bit key in Galois/Counter Mode), the same encryption standard used by government agencies, financial institutions, and security professionals worldwide.</p>
-                <p>All cryptographic operations are performed locally in your browser using the Web Crypto API. No data is transmitted to any server, ensuring complete privacy and security.</p>
-            </div>
-            
-            <div class="tech-grid">
-                <div class="tech-card">
-                    <h3 class="tech-title">
-                        <i class="fas fa-shield-alt"></i> Military Grade Security
-                    </h3>
-                    <p class="tech-desc">AES-256 is approved by the NSA for protecting classified information up to TOP SECRET level.</p>
-                </div>
-                
-                <div class="tech-card">
-                    <h3 class="tech-title">
-                        <i class="fas fa-user-secret"></i> Zero Knowledge
-                    </h3>
-                    <p class="tech-desc">Your data never leaves your device. All encryption/decryption happens locally in your browser.</p>
-                </div>
-                
-                <div class="tech-card">
-                    <h3 class="tech-title">
-                        <i class="fas fa-clock"></i> Auto Expiry
-                    </h3>
-                    <p class="tech-desc">Encrypted data automatically expires after 30 minutes, adding an extra layer of security.</p>
-                </div>
-                
-                <div class="tech-card">
-                    <h3 class="tech-title">
-                        <i class="fas fa-mobile-alt"></i> PWA Ready
-                    </h3>
-                    <p class="tech-desc">Install as a Progressive Web App on any device for offline access to encryption tools.</p>
-                </div>
-            </div>
+        <div class="feature-card">
+          <h4><i class="fas fa-user-secret"></i> Zero Knowledge</h4>
+          <p>No servers, no logs, no tracking. Everything executes inside your browser's Web Crypto API.</p>
         </div>
-    </div>
-    
-    <!-- Footer -->
-    <footer class="footer">
-        <p>© 2026 SWARG Encryption Tool | Military Grade AES-256 Implementation</p>
-        <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--gray);">
-            Powered by Web Crypto API | All cryptographic operations performed locally
-        </p>
-    </footer>
-    
-    <!-- Toast Notification -->
-    <div class="toast" id="toast">
-        <i class="fas fa-check-circle" id="toastIcon"></i>
-        <span id="toastMessage">Operation completed successfully!</span>
-    </div>
-    
-    <!-- Audio Elements (fallback) -->
-    <audio id="typeSound" preload="auto">
-        <source src="https://assets.mixkit.co/sfx/preview/mixkit-keyboard-typing-1386.mp3" type="audio/mpeg">
-    </audio>
-    <audio id="encryptSound" preload="auto">
-        <source src="https://assets.mixkit.co/sfx/preview/mixkit-sci-fi-positive-notification-905.mp3" type="audio/mpeg">
-    </audio>
-    <audio id="decryptSound" preload="auto">
-        <source src="https://assets.mixkit.co/sfx/preview/mixkit-unlock-game-notification-253.mp3" type="audio/mpeg">
-    </audio>
+        <div class="feature-card">
+          <h4><i class="fas fa-clock"></i> Flexible Expiry</h4>
+          <p>Set messages to self-expire in 5 min, 30 min, 24h, or keep them permanent.</p>
+        </div>
+        <div class="feature-card">
+          <h4><i class="fas fa-folder-open"></i> Local File Vault</h4>
+          <p>Encrypt photos, PDFs, and private documents into portable <code>.swarg</code> files.</p>
+        </div>
+      </div>
 
-    <!-- ✅ FIX 4: UPGRADED Floating Dots - More dots + SWARG word formation every 10s -->
-    <script>
-    (function() {
-        var canvas = document.getElementById('dotsCanvas');
-        var ctx = canvas.getContext('2d');
-        var DOT_COUNT = 220; // increased from 130
-        var dots = [];
-        var swargMode = false;
-        var swargTargets = [];
-        var swargTimer = 0;
-        var SWARG_INTERVAL = 10000; // 10 seconds
-        var FORM_DURATION = 2500;   // 2.5s forming
-        var HOLD_DURATION = 2000;   // 2s hold
-        var BREAK_DURATION = 1500;  // 1.5s breaking
-        var phase = 'float'; // float | forming | hold | breaking
-        var phaseStart = 0;
+      <div class="creator-card" id="creatorLinks">
+        <div class="creator-top">
+          <div class="creator-id">
+            <div class="creator-avatar">AK</div>
+            <div>
+              <div class="creator-name">Amar Kumar <i class="fas fa-check-circle" title="Verified Creator"></i></div>
+              <div class="creator-role">Creator of SWARG · Independent Builder</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-pills">
+          <a class="social-pill" href="https://www.instagram.com/president.amar" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+          <a class="social-pill" href="https://x.com/AmarKumarX" target="_blank" rel="noopener"><i class="fab fa-twitter"></i> X</a>
+          <a class="social-pill" href="https://t.me/TheAmarHQ" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> Telegram</a>
+          <a class="social-pill" href="https://www.tiktok.com/@Iamamarcanada" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i> TikTok</a>
+          <a class="social-pill" href="mailto:amar@hiamar.online"><i class="fas fa-envelope"></i> Email</a>
+          <a class="social-pill" href="upi://pay?pa=amarkumarr@fam&pn=Amar%20Kumar&cu=INR"><i class="fas fa-heart"></i> Support (UPI)</a>
+        </div>
+      </div>
 
-        function resize() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-        resize();
-        window.addEventListener('resize', resize);
+      <footer class="footer">
+        © 2026 SWARG · Powered by Web Crypto API
+      </footer>
+    </section>
+  </main>
 
-        // Generate SWARG letter pixel points using canvas text rendering
-        function getSwargPoints(count) {
-            var offscreen = document.createElement('canvas');
-            var ow = Math.min(window.innerWidth * 0.7, 500);
-            var oh = 100;
-            offscreen.width = ow;
-            offscreen.height = oh;
-            var octx = offscreen.getContext('2d');
-            octx.fillStyle = '#fff';
-            octx.font = 'bold ' + Math.floor(oh * 0.75) + 'px Inter, Arial';
-            octx.textAlign = 'center';
-            octx.textBaseline = 'middle';
-            octx.fillText('SWARG', ow / 2, oh / 2);
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle" id="toastIcon"></i>
+    <span id="toastMessage">Done</span>
+  </div>
 
-            var imageData = octx.getImageData(0, 0, ow, oh);
-            var pixels = imageData.data;
-            var points = [];
-            var step = 4;
-            for (var y = 0; y < oh; y += step) {
-                for (var x = 0; x < ow; x += step) {
-                    var idx = (y * ow + x) * 4;
-                    if (pixels[idx + 3] > 128) {
-                        points.push({ x: x, y: y });
-                    }
-                }
-            }
-            // Shuffle
-            for (var i = points.length - 1; i > 0; i--) {
-                var j = Math.floor(Math.random() * (i + 1));
-                var tmp = points[i]; points[i] = points[j]; points[j] = tmp;
-            }
-
-            // Scale to screen center-top area
-            var screenX = window.innerWidth / 2 - ow / 2;
-            var screenY = 40;
-            var scaleX = Math.min(window.innerWidth * 0.7, 500) / ow;
-            var scaleY = 1;
-
-            var result = [];
-            var take = Math.min(count, points.length);
-            for (var k = 0; k < take; k++) {
-                result.push({
-                    x: screenX + points[k].x * scaleX,
-                    y: screenY + points[k].y * scaleY
-                });
-            }
-            return result;
-        }
-
-        // Init dots
-        for (var i = 0; i < DOT_COUNT; i++) {
-            dots.push({
-                x: Math.random() * window.innerWidth,
-                y: Math.random() * window.innerHeight,
-                ox: 0, oy: 0,       // origin (float position)
-                tx: 0, ty: 0,       // target (SWARG position)
-                r: Math.random() * 2.2 + 0.6,
-                speed: Math.random() * 0.8 + 0.25,
-                opacity: Math.random() * 0.5 + 0.15,
-                color: Math.random() > 0.5 ? 'rgba(255,215,0,' : 'rgba(255,255,255,'
-            });
-        }
-
-        var lastSwarg = performance.now();
-
-        function easeInOut(t) {
-            return t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
-        }
-
-        function animate(now) {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            // Phase logic
-            if (phase === 'float') {
-                if (now - lastSwarg >= SWARG_INTERVAL) {
-                    // Start forming SWARG
-                    swargTargets = getSwargPoints(DOT_COUNT);
-                    // Save current positions as origins
-                    for (var i = 0; i < dots.length; i++) {
-                        dots[i].ox = dots[i].x;
-                        dots[i].oy = dots[i].y;
-                        if (swargTargets[i]) {
-                            dots[i].tx = swargTargets[i].x;
-                            dots[i].ty = swargTargets[i].y;
-                        } else {
-                            dots[i].tx = dots[i].x;
-                            dots[i].ty = dots[i].y;
-                        }
-                    }
-                    phase = 'forming';
-                    phaseStart = now;
-                }
-            }
-
-            if (phase === 'forming') {
-                var t = Math.min((now - phaseStart) / FORM_DURATION, 1);
-                var et = easeInOut(t);
-                for (var i = 0; i < dots.length; i++) {
-                    dots[i].x = dots[i].ox + (dots[i].tx - dots[i].ox) * et;
-                    dots[i].y = dots[i].oy + (dots[i].ty - dots[i].oy) * et;
-                    // Gold glow while forming
-                    var op = dots[i].opacity + et * 0.3;
-                    ctx.beginPath();
-                    ctx.arc(dots[i].x, dots[i].y, dots[i].r + et, 0, Math.PI * 2);
-                    ctx.fillStyle = 'rgba(255,215,0,' + Math.min(op, 0.9) + ')';
-                    ctx.fill();
-                }
-                if (t >= 1) { phase = 'hold'; phaseStart = now; }
-
-            } else if (phase === 'hold') {
-                // Draw in SWARG position, shining gold
-                var elapsed = now - phaseStart;
-                var pulse = 0.6 + 0.3 * Math.sin(elapsed / 200);
-                for (var i = 0; i < dots.length; i++) {
-                    ctx.beginPath();
-                    ctx.arc(dots[i].x, dots[i].y, dots[i].r + 0.5, 0, Math.PI * 2);
-                    ctx.fillStyle = 'rgba(255,215,0,' + pulse + ')';
-                    ctx.fill();
-                }
-                if (elapsed >= HOLD_DURATION) {
-                    // Save hold positions as new origins, random targets to break away
-                    for (var i = 0; i < dots.length; i++) {
-                        dots[i].ox = dots[i].x;
-                        dots[i].oy = dots[i].y;
-                        dots[i].tx = Math.random() * canvas.width;
-                        dots[i].ty = Math.random() * canvas.height;
-                    }
-                    phase = 'breaking';
-                    phaseStart = now;
-                }
-
-            } else if (phase === 'breaking') {
-                var t = Math.min((now - phaseStart) / BREAK_DURATION, 1);
-                var et = easeInOut(t);
-                for (var i = 0; i < dots.length; i++) {
-                    dots[i].x = dots[i].ox + (dots[i].tx - dots[i].ox) * et;
-                    dots[i].y = dots[i].oy + (dots[i].ty - dots[i].oy) * et;
-                    var op = dots[i].opacity * (1 - et * 0.5) + et * dots[i].opacity;
-                    ctx.beginPath();
-                    ctx.arc(dots[i].x, dots[i].y, dots[i].r, 0, Math.PI * 2);
-                    ctx.fillStyle = dots[i].color + Math.min(op + 0.1, 0.7) + ')';
-                    ctx.fill();
-                }
-                if (t >= 1) {
-                    // Restore normal float behaviour
-                    for (var i = 0; i < dots.length; i++) {
-                        dots[i].speed = Math.random() * 0.8 + 0.25;
-                    }
-                    phase = 'float';
-                    lastSwarg = now;
-                }
-
-            } else {
-                // Normal float
-                for (var i = 0; i < dots.length; i++) {
-                    var d = dots[i];
-                    ctx.beginPath();
-                    ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-                    ctx.fillStyle = d.color + d.opacity + ')';
-                    ctx.fill();
-                    d.y -= d.speed;
-                    if (d.y + d.r < 0) {
-                        d.y = canvas.height + d.r;
-                        d.x = Math.random() * canvas.width;
-                    }
-                }
-            }
-
-            requestAnimationFrame(animate);
-        }
-
-        requestAnimationFrame(animate);
-    })();
-    </script>
-
-    <!-- ✅ FIX 2: Sound Effects using Web Audio API (no external URLs needed) -->
-    <script>
-    (function() {
-        var AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return;
-        var actx = null;
-
-        function getCtx() {
-            if (!actx) actx = new AudioCtx();
-            return actx;
-        }
-
-        // Typing click sound - short tick
-        function playTyping() {
-            try {
-                var ctx = getCtx();
-                var osc = ctx.createOscillator();
-                var gain = ctx.createGain();
-                osc.connect(gain);
-                gain.connect(ctx.destination);
-                osc.type = 'square';
-                osc.frequency.setValueAtTime(800, ctx.currentTime);
-                osc.frequency.exponentialRampToValueAtTime(400, ctx.currentTime + 0.04);
-                gain.gain.setValueAtTime(0.08, ctx.currentTime);
-                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.05);
-                osc.start(ctx.currentTime);
-                osc.stop(ctx.currentTime + 0.05);
-            } catch(e) {}
-        }
-
-        // Encrypt sound - sci-fi rising beep
-        function playEncrypt() {
-            try {
-                var ctx = getCtx();
-                var t = ctx.currentTime;
-                // Rising sweep
-                var osc1 = ctx.createOscillator();
-                var osc2 = ctx.createOscillator();
-                var gain = ctx.createGain();
-                osc1.connect(gain); osc2.connect(gain);
-                gain.connect(ctx.destination);
-                osc1.type = 'sine';
-                osc2.type = 'triangle';
-                osc1.frequency.setValueAtTime(300, t);
-                osc1.frequency.exponentialRampToValueAtTime(1200, t + 0.3);
-                osc2.frequency.setValueAtTime(600, t);
-                osc2.frequency.exponentialRampToValueAtTime(2400, t + 0.3);
-                gain.gain.setValueAtTime(0.3, t);
-                gain.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
-                osc1.start(t); osc1.stop(t + 0.5);
-                osc2.start(t); osc2.stop(t + 0.5);
-                // Second beep
-                var osc3 = ctx.createOscillator();
-                var g2 = ctx.createGain();
-                osc3.connect(g2); g2.connect(ctx.destination);
-                osc3.type = 'sine';
-                osc3.frequency.setValueAtTime(1800, t + 0.35);
-                g2.gain.setValueAtTime(0.2, t + 0.35);
-                g2.gain.exponentialRampToValueAtTime(0.001, t + 0.7);
-                osc3.start(t + 0.35); osc3.stop(t + 0.7);
-            } catch(e) {}
-        }
-
-        // Decrypt sound - unlock chime descending
-        function playDecrypt() {
-            try {
-                var ctx = getCtx();
-                var t = ctx.currentTime;
-                var freqs = [1200, 900, 600, 400];
-                for (var i = 0; i < freqs.length; i++) {
-                    (function(freq, delay) {
-                        var osc = ctx.createOscillator();
-                        var gain = ctx.createGain();
-                        osc.connect(gain); gain.connect(ctx.destination);
-                        osc.type = 'sine';
-                        osc.frequency.setValueAtTime(freq, t + delay);
-                        gain.gain.setValueAtTime(0.25, t + delay);
-                        gain.gain.exponentialRampToValueAtTime(0.001, t + delay + 0.25);
-                        osc.start(t + delay);
-                        osc.stop(t + delay + 0.25);
-                    })(freqs[i], i * 0.12);
-                }
-            } catch(e) {}
-        }
-
-        // Throttle typing sound
-        var lastType = 0;
-        document.querySelectorAll('.textarea, .input').forEach(function(el) {
-            el.addEventListener('keydown', function() {
-                var now = Date.now();
-                if (now - lastType > 80) {
-                    lastType = now;
-                    playTyping();
-                }
-            });
-        });
-
-        // Button sounds
-        document.addEventListener('click', function(e) {
-            var btn = e.target.closest('button');
-            if (!btn) return;
-            if (btn.id === 'encryptBtn') {
-                playEncrypt();
-            } else if (btn.id === 'decryptBtn') {
-                playDecrypt();
-            } else if (btn.classList.contains('button') || btn.classList.contains('tab') || btn.classList.contains('toggle-password') || btn.classList.contains('copy-button')) {
-                playTyping();
-            }
-        });
-
-        // Expose for script.js in case it calls them
-        window.swargSounds = { playEncrypt: playEncrypt, playDecrypt: playDecrypt, playTyping: playTyping };
-    })();
-    </script>
-
-    <!-- ✅ FIX 3: Scan animation trigger - show on encrypt/decrypt button click -->
-    <script>
-    (function() {
-        function showScan(duration) {
-            var overlay = document.getElementById('loadingOverlay');
-            if (!overlay) return;
-            overlay.classList.add('show');
-            setTimeout(function() {
-                overlay.classList.remove('show');
-            }, duration || 2000);
-        }
-
-        // Intercept encrypt & decrypt buttons BEFORE script.js runs
-        document.addEventListener('click', function(e) {
-            var btn = e.target.closest('button');
-            if (!btn) return;
-            if (btn.id === 'encryptBtn' || btn.id === 'decryptBtn') {
-                var encText = document.getElementById('encryptText');
-                var decText = document.getElementById('decryptText');
-                var encPass = document.getElementById('encryptPassword');
-                var decPass = document.getElementById('decryptPassword');
-                // Only show scan if there is input
-                if (btn.id === 'encryptBtn' && encText && encText.value.trim() && encPass && encPass.value) {
-                    showScan(2000);
-                }
-                if (btn.id === 'decryptBtn' && decText && decText.value.trim() && decPass && decPass.value) {
-                    showScan(2000);
-                }
-            }
-        }, true); // capture phase so it fires before script.js handlers
-    })();
-    </script>
-
-    <script src="script.js"></script>
+  <script src="script.js?v=4.0"></script>
 </body>
 </html>
